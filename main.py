@@ -47,7 +47,7 @@ def get_html(url):
     }
     r = requests.get(url, headers=headers, timeout=20)
     r.raise_for_status()
-    return r.text
+    return r.content.decode("utf-8")
 
 
 def fetch_articles():
